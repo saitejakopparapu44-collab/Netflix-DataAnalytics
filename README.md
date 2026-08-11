@@ -78,7 +78,7 @@ Netflix-Data-Analysis
 Clone the repository
 
 ```bash
-git clone https://github.com/2300080347M/Netflix-Data-Analysis.git
+git clone [https://github.com/saitejakopparapu44-collab/Netflix-DataAnalytics.git]
 ```
 
 Install dependencies
@@ -97,6 +97,6 @@ python main.py
 
 ## 👨‍💻 Author
 
-**Mahesh Kandukuri**
+**Kopparapu Sai Teja**
 
-GitHub: https://github.com/2300080347M
+GitHub: [https://github.com/saitejakopparapu44-collab/Netflix-DataAnalytics]
